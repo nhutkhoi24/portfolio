@@ -4,13 +4,10 @@ var cvData = {
     name: "Hà Nhựt Khôi",
     title: "Information Assurance",
     subtitle: "I turn security threats into actionable defenses.",
-    bio: "Hà Nhựt Khôi — Information Assurance undergraduate at FPT University Can Tho (GPA 3.25 / 4.0). Prospective Master's researcher specializing in AI for Threat Detection, Malware Reverse Engineering, Autonomous SOC Operations, and Resilient Defense Networks in South Korea (Global Korea Scholarship - GKS-G Candidate).",
+    bio: "Hà Nhựt Khôi — Information Assurance undergraduate at FPT University Can Tho, specializing in Malware Reverse Engineering, SOC Operations, Threat Detection, and Resilient Defense Networks.",
     email: "khoihn.ce190080@gmail.com",
     phone: "079-257-7603",
     location: "Can Tho & Ca Mau, Vietnam",
-    gpa: "3.25 / 4.0",
-    targetDegree: "Master of Science (M.S.) in Cybersecurity",
-    scholarshipTarget: "Global Korea Scholarship (GKS-G)",
     github: "https://github.com/nhutkhoi24",
     linkedin: "https://www.linkedin.com/in/nh%E1%BB%B1t-kh%C3%B4i-h%C3%A0-769003403/",
     profileImage: "image/nhutkhoi.png",
@@ -20,7 +17,7 @@ var cvData = {
     {
       school: "FPT University, Can Tho Campus",
       major: "Information Assurance (Cybersecurity)",
-      status: "Bachelor Candidate (GPA: 7.722/10 · B+ / ~3.25/4.0)",
+      status: "Bachelor Candidate (2023 – 2027 Expected)",
       date: "09/2023 - 2027 (Expected)",
       description: "Major in Information Assurance. Core research focus: Malware Reverse Engineering, Applied Cryptography, Resilient Network Administration & Defense Systems (Cisco CCNA certified), and Penetration Testing Automation."
     },
@@ -138,7 +135,6 @@ var cvData = {
       category: "Languages & Soft Skills",
       items: [
         { name: "English (Professional Working)", level: "CEFR B2 Target" },
-        { name: "Korean (Elementary)", level: "TOPIK Preparation" },
         { name: "Analytical Problem Solving", level: "Applied" },
         { name: "Technical Leadership", level: "CTO Experience" },
       ],
